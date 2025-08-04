@@ -409,3 +409,22 @@
     margin-bottom: 3rem;
   }
 }
+.join-banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(to right, rgb(10,10,10),rgb(0,0,0));
+  color: white;
+  font-family: 'font', sans-serif;
+  font-size: clamp(1rem, 2.5vw, 1.5rem);
+  text-align: center;
+  padding: 1rem;
+  text-decoration: none;
+  z-index: 1000;
+  transition: background 0.3s ease;
+}
+
+.join-banner:hover {
+  background: linear-gradient(to right, #111111cc, #111111ee);
+}

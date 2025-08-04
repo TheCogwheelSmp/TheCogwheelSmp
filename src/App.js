@@ -1,8 +1,8 @@
 import React from 'react';
 import './App.css';
-import title from './Images/title.png'
-import discord from './Images/discord.webp'
-import kofi from './Images/kofi.webp'
+import title from './Images/title.png';
+import discord from './Images/discord.webp';
+import kofi from './Images/kofi.webp';
 import FooterCarousel from './footercarousel';
 
 function App() {
@@ -11,21 +11,18 @@ function App() {
       <div className="hero-section">
         <div className="hero-content">
           <img src={title} className="title" alt="Title" />
-          <a href="https://discord.gg/CN3bysZSqT" className="join-link">
-            Join and get whitelisted today!
-          </a>
         </div>
 
         <div className="top-nav">
           <div className="nav-links">
-            <div 
+            <div
               className="nav-item"
               onClick={() => window.location.href = 'https://discord.gg/CN3bysZSqT'}
             >
               <img src={discord} className="nav-icon" alt="Discord" />
               <span>Discord</span>
             </div>
-            <div 
+            <div
               className="nav-item"
               onClick={() => window.location.href = 'https://ko-fi.com/thecogwheelsmp'}
             >
@@ -44,6 +41,9 @@ function App() {
       </div>
 
 
+      <a href="https://discord.gg/CN3bysZSqT" className="join-banner">
+        Join and get whitelisted today!
+      </a>
     </div>
   );
 }
