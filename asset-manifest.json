@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/TheCogwheelSmp/static/css/main.0e1d863d.css",
-    "main.js": "/TheCogwheelSmp/static/js/main.a001b28d.js",
+    "main.css": "/TheCogwheelSmp/static/css/main.4aee2dba.css",
+    "main.js": "/TheCogwheelSmp/static/js/main.61716f80.js",
     "static/js/453.b949cb62.chunk.js": "/TheCogwheelSmp/static/js/453.b949cb62.chunk.js",
     "static/media/2.png": "/TheCogwheelSmp/static/media/2.d5795f8bc143c95a8b45.png",
     "static/media/9.png": "/TheCogwheelSmp/static/media/9.6f5d26e9b9b8a386d04e.png",
@@ -20,12 +20,12 @@
     "static/media/discord.webp": "/TheCogwheelSmp/static/media/discord.c95737d88093d0de5ec0.webp",
     "static/media/kofi.webp": "/TheCogwheelSmp/static/media/kofi.ca4b2447d34b544ed82f.webp",
     "index.html": "/TheCogwheelSmp/index.html",
-    "main.0e1d863d.css.map": "/TheCogwheelSmp/static/css/main.0e1d863d.css.map",
-    "main.a001b28d.js.map": "/TheCogwheelSmp/static/js/main.a001b28d.js.map",
+    "main.4aee2dba.css.map": "/TheCogwheelSmp/static/css/main.4aee2dba.css.map",
+    "main.61716f80.js.map": "/TheCogwheelSmp/static/js/main.61716f80.js.map",
     "453.b949cb62.chunk.js.map": "/TheCogwheelSmp/static/js/453.b949cb62.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.0e1d863d.css",
-    "static/js/main.a001b28d.js"
+    "static/css/main.4aee2dba.css",
+    "static/js/main.61716f80.js"
   ]
 }
