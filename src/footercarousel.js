@@ -11,9 +11,9 @@ import image9 from './Images/9.png'
 import image10 from './Images/10.png'
 import image11 from './Images/11.png'
 import image12 from './Images/12.png'
-
+import image13 from './Images/13.png'
 function FooterCarousel() {
-  const images = [image1, image2, image3, image4, image5, image6, image7, image8, image9, image10, image11, image12];
+  const images = [image1, image2, image3, image4, image5, image6, image7, image8, image9, image10, image11, image12, image13];
   const [current, setCurrent] = useState(0);
   const [prev, setPrev] = useState(null);
   const [isTransitioning, setIsTransitioning] = useState(false);
