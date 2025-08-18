@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/TheCogwheelSmp/static/css/main.4aee2dba.css",
-    "main.js": "/TheCogwheelSmp/static/js/main.61716f80.js",
+    "main.js": "/TheCogwheelSmp/static/js/main.2fa9aa7d.js",
     "static/js/453.b949cb62.chunk.js": "/TheCogwheelSmp/static/js/453.b949cb62.chunk.js",
     "static/media/2.png": "/TheCogwheelSmp/static/media/2.d5795f8bc143c95a8b45.png",
     "static/media/9.png": "/TheCogwheelSmp/static/media/9.6f5d26e9b9b8a386d04e.png",
@@ -16,16 +16,17 @@
     "static/media/3.png": "/TheCogwheelSmp/static/media/3.32f409749501399ba5eb.png",
     "static/media/4.png": "/TheCogwheelSmp/static/media/4.cc080206fc6a1f1ed82b.png",
     "static/media/5.png": "/TheCogwheelSmp/static/media/5.eeecf0946f7e6709bfc7.png",
+    "static/media/13.png": "/TheCogwheelSmp/static/media/13.74c348dcded9f78f0b0b.png",
     "static/media/font.otf": "/TheCogwheelSmp/static/media/font.82ba08919dc2add9422f.otf",
     "static/media/discord.webp": "/TheCogwheelSmp/static/media/discord.c95737d88093d0de5ec0.webp",
     "static/media/kofi.webp": "/TheCogwheelSmp/static/media/kofi.ca4b2447d34b544ed82f.webp",
     "index.html": "/TheCogwheelSmp/index.html",
     "main.4aee2dba.css.map": "/TheCogwheelSmp/static/css/main.4aee2dba.css.map",
-    "main.61716f80.js.map": "/TheCogwheelSmp/static/js/main.61716f80.js.map",
+    "main.2fa9aa7d.js.map": "/TheCogwheelSmp/static/js/main.2fa9aa7d.js.map",
     "453.b949cb62.chunk.js.map": "/TheCogwheelSmp/static/js/453.b949cb62.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.4aee2dba.css",
-    "static/js/main.61716f80.js"
+    "static/js/main.2fa9aa7d.js"
   ]
 }
